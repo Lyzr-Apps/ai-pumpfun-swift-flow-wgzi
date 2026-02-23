@@ -1,0 +1,40 @@
+{
+  "agent_name": "Gamification Agent",
+  "agent_id": "699c37ffdd37e749f182945a",
+  "description": "Evaluates user trading patterns, awards achievements, calculates safety streaks, and manages leaderboard rankings",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "username": "string",
+    "safety_score": "number",
+    "total_scans": "number",
+    "rugs_dodged": "number",
+    "safety_streak_days": "number",
+    "rank": "number",
+    "achievement_points": "number",
+    "new_achievements": "string",
+    "all_achievements": "string",
+    "locked_achievements": "string",
+    "leaderboard_position": "string",
+    "profile_title": "string",
+    "encouragement_message": "string",
+    "next_milestone": "string"
+  },
+  "example_response": {
+    "username": "sample string",
+    "safety_score": 0,
+    "total_scans": 0,
+    "rugs_dodged": 0,
+    "safety_streak_days": 0,
+    "rank": 0,
+    "achievement_points": 0,
+    "new_achievements": "sample string",
+    "all_achievements": "sample string",
+    "locked_achievements": "sample string",
+    "leaderboard_position": "sample string",
+    "profile_title": "sample string",
+    "encouragement_message": "sample string",
+    "next_milestone": "sample string"
+  }
+}

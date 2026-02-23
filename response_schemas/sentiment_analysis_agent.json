@@ -1,0 +1,21 @@
+{
+  "agent_name": "Sentiment Analysis Agent",
+  "agent_id": "699c37d8bccc12b233f58b70",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "token_name": "string",
+    "overall_sentiment": "string",
+    "sentiment_score": "number",
+    "hype_authenticity": "number",
+    "bot_activity_level": "string",
+    "twitter_mentions": "string",
+    "telegram_activity": "string",
+    "influencer_involvement": "string",
+    "red_flags": "string",
+    "community_health": "string",
+    "key_findings": "string",
+    "recommendation": "string"
+  }
+}

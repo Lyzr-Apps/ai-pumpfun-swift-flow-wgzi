@@ -1,0 +1,23 @@
+{
+  "agent_name": "Gamification Agent",
+  "agent_id": "699c37ffdd37e749f182945a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "username": "string",
+    "safety_score": "number",
+    "total_scans": "number",
+    "rugs_dodged": "number",
+    "safety_streak_days": "number",
+    "rank": "number",
+    "achievement_points": "number",
+    "new_achievements": "string",
+    "all_achievements": "string",
+    "locked_achievements": "string",
+    "leaderboard_position": "string",
+    "profile_title": "string",
+    "encouragement_message": "string",
+    "next_milestone": "string"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "agent_name": "Token Analysis Coordinator",
+  "agent_id": "699c37ff889152efca468d43",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "token_name": "string",
+    "contract_address": "string",
+    "overall_risk_score": "number",
+    "risk_verdict": "string",
+    "scam_score": "number",
+    "sentiment_score": "number",
+    "trade_risk_score": "number",
+    "liquidity_locked": "string",
+    "creator_wallet_clean": "string",
+    "honeypot_status": "string",
+    "mint_authority_revoked": "string",
+    "rug_pull_risk_level": "string",
+    "community_sentiment": "string",
+    "hype_authenticity_score": "number",
+    "bot_activity": "string",
+    "social_red_flags": "string",
+    "max_recommended_buy": "string",
+    "suggested_stop_loss": "string",
+    "take_profit_targets": "string",
+    "position_size_advice": "string",
+    "actionable_summary": "string"
+  }
+}

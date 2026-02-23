@@ -1,0 +1,62 @@
+{
+  "agent_name": "Token Analysis Coordinator",
+  "agent_id": "699c37ff889152efca468d43",
+  "description": "Coordinates scam detection, sentiment analysis, and trade advisory sub-agents; aggregates all findings into a unified Token Safety Report with overall risk score",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "token_name": "string",
+    "contract_address": "string",
+    "overall_risk_score": "number",
+    "risk_verdict": "string",
+    "scam_score": "number",
+    "sentiment_score": "number",
+    "trade_risk_score": "number",
+    "liquidity_locked": "string",
+    "creator_wallet_clean": "string",
+    "honeypot_status": "string",
+    "mint_authority_revoked": "string",
+    "rug_pull_risk_level": "string",
+    "community_sentiment": "string",
+    "hype_authenticity_score": "number",
+    "bot_activity": "string",
+    "social_red_flags": "string",
+    "max_recommended_buy": "string",
+    "suggested_stop_loss": "string",
+    "take_profit_targets": "string",
+    "position_size_advice": "string",
+    "actionable_summary": "string"
+  },
+  "example_response": {
+    "token_name": "sample string",
+    "contract_address": "sample string",
+    "overall_risk_score": 0,
+    "risk_verdict": "sample string",
+    "scam_score": 0,
+    "sentiment_score": 0,
+    "trade_risk_score": 0,
+    "liquidity_locked": "sample string",
+    "creator_wallet_clean": "sample string",
+    "honeypot_status": "sample string",
+    "mint_authority_revoked": "sample string",
+    "rug_pull_risk_level": "sample string",
+    "community_sentiment": "sample string",
+    "hype_authenticity_score": 0,
+    "bot_activity": "sample string",
+    "social_red_flags": "sample string",
+    "max_recommended_buy": "sample string",
+    "suggested_stop_loss": "sample string",
+    "take_profit_targets": "sample string",
+    "position_size_advice": "sample string",
+    "actionable_summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

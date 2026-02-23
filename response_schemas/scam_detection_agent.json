@@ -1,0 +1,20 @@
+{
+  "agent_name": "Scam Detection Agent",
+  "agent_id": "699c37d88fb87570f8df8fd5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "token_name": "string",
+    "contract_address": "string",
+    "overall_scam_score": "number",
+    "liquidity_locked": "string",
+    "creator_wallet_status": "string",
+    "honeypot_check": "string",
+    "mint_authority_revoked": "string",
+    "rug_pull_risk": "string",
+    "flags": "string",
+    "evidence_summary": "string",
+    "recommendation": "string"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "agents": {
+    "token_analysis_coordinator": {
+      "agent_id": "699c37ff889152efca468d43",
+      "name": "Token Analysis Coordinator",
+      "type": "manager"
+    },
+    "scam_detection_agent": {
+      "agent_id": "699c37d88fb87570f8df8fd5",
+      "name": "Scam Detection Agent",
+      "type": "sub-agent"
+    },
+    "sentiment_analysis_agent": {
+      "agent_id": "699c37d8bccc12b233f58b70",
+      "name": "Sentiment Analysis Agent",
+      "type": "sub-agent"
+    },
+    "trade_advisor_agent": {
+      "agent_id": "699c37d9bccc12b233f58b72",
+      "name": "Trade Advisor Agent",
+      "type": "sub-agent"
+    },
+    "gamification_agent": {
+      "agent_id": "699c37ffdd37e749f182945a",
+      "name": "Gamification Agent",
+      "type": "independent"
+    }
+  }
+}

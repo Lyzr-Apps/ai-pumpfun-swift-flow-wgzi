@@ -1,0 +1,23 @@
+{
+  "agent_name": "Trade Advisor Agent",
+  "agent_id": "699c37d9bccc12b233f58b72",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "token_name": "string",
+    "current_price": "string",
+    "market_cap": "string",
+    "liquidity_depth": "string",
+    "max_buy_recommendation": "string",
+    "suggested_stop_loss": "string",
+    "take_profit_targets": "string",
+    "entry_strategy": "string",
+    "estimated_slippage": "string",
+    "position_size_percentage": "string",
+    "risk_reward_ratio": "string",
+    "trade_verdict": "string",
+    "confidence_level": "string",
+    "recommendation": "string"
+  }
+}

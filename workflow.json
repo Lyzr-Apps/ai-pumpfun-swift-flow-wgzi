@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Input", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Token Analysis Coordinator", "nodeCategory": "agent"},
+    {"id": "scam_agent", "type": "Agent", "label": "Scam Detection Agent", "nodeCategory": "agent"},
+    {"id": "sentiment_agent", "type": "Agent", "label": "Sentiment Analysis Agent", "nodeCategory": "agent"},
+    {"id": "trade_agent", "type": "Agent", "label": "Trade Advisor Agent", "nodeCategory": "agent"},
+    {"id": "gamification_agent", "type": "Agent", "label": "Gamification Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Token Safety Report", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "scam_agent"},
+    {"source": "manager_agent", "target": "sentiment_agent"},
+    {"source": "manager_agent", "target": "trade_agent"},
+    {"source": "scam_agent", "target": "output_node"},
+    {"source": "sentiment_agent", "target": "output_node"},
+    {"source": "trade_agent", "target": "output_node"},
+    {"source": "input_node", "target": "gamification_agent"}
+  ],
+  "agents": {
+    "699c37ff889152efca468d43": {"name": "Token Analysis Coordinator", "type": "manager"},
+    "699c37d88fb87570f8df8fd5": {"name": "Scam Detection Agent", "type": "sub-agent"},
+    "699c37d8bccc12b233f58b70": {"name": "Sentiment Analysis Agent", "type": "sub-agent"},
+    "699c37d9bccc12b233f58b72": {"name": "Trade Advisor Agent", "type": "sub-agent"},
+    "699c37ffdd37e749f182945a": {"name": "Gamification Agent", "type": "independent"}
+  }
+}
